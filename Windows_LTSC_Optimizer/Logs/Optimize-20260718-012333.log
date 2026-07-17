@@ -1,0 +1,3 @@
+﻿2026-07-18 01:23:33Z [INFO] Windows LTSC Optimizer started. Action=Optimize; Profile=Balanced; DryRun=True.
+2026-07-18 01:23:33Z [INFO] Starting profile 'Balanced'.
+2026-07-18 01:23:33Z [ERROR] Access denied 
